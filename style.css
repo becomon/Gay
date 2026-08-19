@@ -1,0 +1,49 @@
+body{
+    margin:0;
+    height:100vh;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    background:#ffd6e7;
+    font-family:Arial, sans-serif;
+}
+
+.contenedor{
+    text-align:center;
+}
+
+h1{
+    font-size:45px;
+    color:#d10068;
+}
+
+button{
+
+    width:120px;
+    height:55px;
+
+    font-size:20px;
+
+    border:none;
+    border-radius:10px;
+
+    cursor:pointer;
+
+    margin:15px;
+}
+
+#si{
+
+    background:#39d353;
+    color:white;
+
+}
+
+#no{
+
+    background:#ff4d4d;
+    color:white;
+
+}
